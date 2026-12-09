@@ -1,17 +1,35 @@
 MANIE'S THRIFT WEBSITE
+======================
 
-Open index.html in a browser to view the responsive website.
+HOW TO OPEN THE WEBSITE IN VS CODE
 
-Responsive layouts:
-- Desktop/laptop: full navigation, two-column hero and story, three product cards.
-- Tablet: condensed header and spacing.
-- Phone: stacked hero/story, compact navigation, two-column product cards, stacked footer.
+1. Download and extract the Manies-Thrift-Website.zip folder.
+2. Open Visual Studio Code.
+3. Select File > Open Folder.
+4. Choose the extracted "Manies-Thrift-Website" folder.
+5. Open index.html.
+6. If you have the Live Server extension, right-click index.html and select
+   "Open with Live Server".
+7. Otherwise, open index.html directly in a web browser.
 
-Before publishing:
-1. Replace the sample fashion photos (images.unsplash.com URLs) with your own product and shop photos.
-2. Update social profile links in the footer to your real accounts.
-3. Add real product names, prices and stock information.
-4. The email signup is a front-end demo; connect it to a mailing-list service if you want to collect emails.
-5. WhatsApp ordering links use the business number supplied for Manie's Thrift.
+FILES
+-----
+index.html       Home page
+categories.html  Clothing categories
+shop.html        Products and displayed prices
+contact.html     Business contact details
+style.css        Website styling and responsive layout
+script.js        Mobile navigation menu
 
-The site is a single self-contained HTML file with embedded CSS and JavaScript. An internet connection is needed for the sample photos.
+IMPORTANT CUSTOMISATION NOTES
+-----------------------------
+- The shop currently displays NLe 90–120 as a price range because the exact
+  price for each individual clothing category has not yet been specified.
+  Update the prices in shop.html when you confirm which items cost NLe 90
+  and which cost NLe 120.
+- The photographs are online sample images. Replace them with your own
+  product photographs when available. Internet access is required for
+  these sample images and the optional Google Fonts.
+- Check the contact details before publishing.
+- This is a front-end demonstration website. It does not process payments
+  or maintain live stock/inventory.
